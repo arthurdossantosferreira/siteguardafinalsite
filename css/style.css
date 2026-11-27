@@ -1,0 +1,264 @@
+:root {
+  --pergaminho: #e6d7b9;
+  --pergaminho-claro: #f1e8d6;
+  --azul-marinho: #1b364a;
+  --azul-escuro: #132838;
+  --ouro: #b89146;
+  --ouro-claro: #c29b52;
+  --terracota: #9e4b35;
+  --verde-oliva: #4a5d4e;
+  --tinta: #16242f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--pergaminho);
+  color: var(--tinta);
+  font-family: "EB Garamond", Georgia, serif;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 48px 48px;
+}
+
+/* Cabeçalho */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--azul-marinho);
+}
+
+.logo img {
+  width: 56px;
+  height: 56px;
+}
+
+.nome {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: var(--azul-marinho);
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--tinta);
+  font-size: 20px;
+}
+
+.nav-links a:hover {
+  color: var(--ouro);
+}
+
+/* Botões */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-gold {
+  background-color: var(--ouro);
+  color: var(--pergaminho-claro);
+  min-width: 136px;
+}
+
+.btn-gold:hover {
+  background-color: #a67f36;
+}
+
+.btn-primario {
+  background-color: var(--azul-marinho);
+  color: var(--pergaminho);
+  min-width: 196px;
+}
+
+.btn-primario:hover {
+  background-color: var(--azul-escuro);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--ouro);
+  border: 2px solid var(--ouro);
+  min-width: 156px;
+}
+
+.btn-outline:hover {
+  background-color: #decba6;
+}
+
+/* Seção Principal */
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  margin-bottom: 52px;
+}
+
+.main-conteudo {
+  width: 48%;
+}
+
+.main-titulo {
+  font-size: 54px;
+  line-height: 1.12;
+  color: var(--azul-escuro);
+  margin-bottom: 22px;
+}
+
+.main-descricao {
+  font-size: 21px;
+  line-height: 1.5;
+  color: var(--tinta);
+  margin-bottom: 32px;
+}
+
+.acoes-main {
+  display: flex;
+  gap: 16px;
+}
+
+/* Mapa e Selo */
+.main-visual {
+  width: 50%;
+}
+
+.map-frame {
+  position: relative;
+  background-color: var(--azul-marinho);
+  padding: 12px;
+  border: 3px solid var(--ouro-claro);
+}
+
+.mapa-imagem {
+  width: 100%;
+  display: block;
+}
+
+.selo {
+  position: absolute;
+  right: -12px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: var(--azul-marinho);
+  color: var(--pergaminho-claro);
+  padding: 12px 18px;
+  border: 2px solid var(--ouro-claro);
+}
+
+.selo-texto {
+  font-size: 17px;
+  line-height: 1.25;
+}
+
+.selo img {
+  width: 56px;
+  height: 56px;
+}
+
+/* Cards de Funções */
+.funcoes {
+  display: flex;
+  gap: 24px;
+}
+
+.cartao-funcao {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background-color: var(--pergaminho-claro);
+  border: 2px solid var(--ouro-claro);
+  border-radius: 6px;
+  padding: 22px 24px;
+}
+
+.icone-funcao img {
+  width: 68px;
+  height: 68px;
+}
+
+.texto-funcao h2 {
+  font-size: 24px;
+  color: var(--azul-escuro);
+  margin-bottom: 4px;
+}
+
+.texto-funcao p {
+  font-size: 18px;
+  color: var(--tinta);
+}
+
+/* Modais das interações JS */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(19, 40, 56, 0.7);
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal-caixa {
+  background-color: var(--pergaminho-claro);
+  border: 3px solid var(--ouro-claro);
+  border-radius: 8px;
+  padding: 28px;
+  max-width: 440px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal-caixa h2 {
+  color: var(--azul-escuro);
+  font-size: 28px;
+}
+
+.campo-triagem {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.resultado-triagem {
+  font-size: 20px;
+  font-weight: bold;
+  min-height: 28px;
+}

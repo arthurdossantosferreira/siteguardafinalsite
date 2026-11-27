@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SALVAGUARDA</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="logo">
+      <img src="assets/logo-salvaguarda.png" alt="Logo Salvaguarda" />
+      <span class="nome">SALVAGUARDA</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#inicio">Início</a>
+      <a href="#">O Projeto</a>
+      <a href="#">Mapa</a>
+      <a href="#">Triagem</a>
+      <a href="#">Selos</a>
+    </nav>
+
+    <a href="#" id="btn-acessar" class="btn btn-gold">Acessar</a>
+  </header>
+
+  <main id="inicio" class="main">
+    <div class="main-conteudo">
+      <h1 class="main-titulo">
+        Proteção sanitária das Grandes Navegações
+      </h1>
+      <p class="main-descricao">
+        Uma plataforma histórica para monitoramento, triagem e controle de saúde nas rotas do Atlântico,
+        garantindo a segurança dos portos e das tripulações contra ameaças do mar.
+      </p>
+      <div class="acoes-main">
+        <a href="#" class="btn btn-primario">Explorar Mapa</a>
+        <a href="#" id="btn-selos" class="btn btn-outline">Ver Selos</a>
+      </div>
+    </div>
+
+    <div class="main-visual">
+      <div class="map-frame">
+        <img src="assets/mapa-salvaguarda.png" alt="Mapa histórico" class="mapa-imagem" />
+        <div class="selo">
+          <span class="selo-texto">Selo de<br />Livre Prática</span>
+          <img src="assets/selo-livre-pratica.png" alt="Selo de Livre Prática" />
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="funcoes">
+    <article class="cartao-funcao">
+      <div class="icone-funcao">
+        <img src="assets/icone-mapa.png" alt="Mapa de Alertas" />
+      </div>
+      <div class="texto-funcao">
+        <h2>Mapa de Alertas</h2>
+        <p>Alertas de saúde e riscos marítimos</p>
+      </div>
+    </article>
+
+    <article class="cartao-funcao">
+      <div class="icone-funcao">
+        <img src="assets/selo-triagem.png" alt="Triagem Sanitária" />
+      </div>
+      <div class="texto-funcao">
+        <h2>Triagem Sanitária</h2>
+        <p>Avaliação de tripulações e cargas</p>
+      </div>
+    </article>
+
+    <article class="cartao-funcao">
+      <div class="icone-funcao">
+        <img src="assets/selo-portuario.png" alt="Selos Portuários" />
+      </div>
+      <div class="texto-funcao">
+        <h2>Selos Portuários</h2>
+        <p>Emissão e validação de certificados</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- Modal 1: Selos -->
+  <div id="modal-selos" class="modal">
+    <div class="modal-caixa">
+      <h2>Selos do SALVAGUARDA</h2>
+      <p><strong>Livre Prática:</strong> Tripulação sem sintomas, desembarque liberado.</p>
+      <p><strong>Quarentena Cumprida:</strong> 14 dias de isolamento concluídos.</p>
+      <p><strong>Troca Silenciosa:</strong> Comércio autorizado sem contato físico.</p>
+      <p><strong>Selo Suspenso:</strong> Porto ou embarcação sob alerta sanitário.</p>
+      <button id="fechar-selos" class="btn btn-primario">Fechar</button>
+    </div>
+  </div>
+
+  <!-- Modal 2: Simulador de Triagem -->
+  <div id="modal-triagem" class="modal">
+    <div class="modal-caixa">
+      <h2>Triagem Sanitária Rápida</h2>
+      <label class="campo-triagem">
+        <input type="checkbox" id="sintoma-febre" />
+        Tripulantes com febre alta
+      </label>
+      <label class="campo-triagem">
+        <input type="checkbox" id="sintoma-manchas" />
+        Manchas ou feridas na pele
+      </label>
+      <button id="btn-avaliar" class="btn btn-gold">Emitir Parecer</button>
+      <p id="resultado-triagem" class="resultado-triagem"></p>
+      <button id="fechar-triagem" class="btn btn-outline">Fechar</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
