@@ -262,3 +262,46 @@ body {
   font-weight: bold;
   min-height: 28px;
 }
+
+@media (max-width: 900px) {
+  body {
+    padding: 20px;
+  
+}
+
+.navbar {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.nav-links {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.main {
+  flex-direction: column;
+  gap: 32px;
+}
+
+.main-conteudo,
+.main-visual {
+  width: 100%;
+}
+
+.acoes-main {
+  flex-wrap: wrap;
+}
+
+.selo {
+  right: 12px;
+  bottom: 12px;
+}
+
+.funcoes {
+  flex-direction: column;
+}
+}
